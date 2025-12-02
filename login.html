@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>St. Text's Tickles - Login</title>
+    <link rel="stylesheet" href="login-styles.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-box">
+            <div class="school-header">
+                <div class="school-logo">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Shield background -->
+                        <path d="M 50 10 L 80 25 L 80 55 Q 80 75 50 90 Q 20 75 20 55 L 20 25 Z" fill="#667eea" stroke="#000" stroke-width="2"/>
+                        <!-- Book -->
+                        <rect x="35" y="35" width="30" height="25" fill="#2ecc71" stroke="#000" stroke-width="1.5" rx="2"/>
+                        <!-- Book pages line -->
+                        <line x1="50" y1="35" x2="50" y2="60" stroke="#000" stroke-width="1"/>
+                        <!-- Book lines -->
+                        <line x1="38" y1="42" x2="48" y2="42" stroke="#000" stroke-width="0.8"/>
+                        <line x1="38" y1="48" x2="48" y2="48" stroke="#000" stroke-width="0.8"/>
+                        <line x1="38" y1="54" x2="48" y2="54" stroke="#000" stroke-width="0.8"/>
+                        <line x1="52" y1="42" x2="62" y2="42" stroke="#000" stroke-width="0.8"/>
+                        <line x1="52" y1="48" x2="62" y2="48" stroke="#000" stroke-width="0.8"/>
+                        <line x1="52" y1="54" x2="62" y2="54" stroke="#000" stroke-width="0.8"/>
+                    </svg>
+                </div>
+                <h1>Saint Text's Tickles Int</h1>
+                <p class="school-tagline">Student Portal</p>
+            </div>
+
+            <form class="login-form" id="loginForm">
+                <div class="form-group">
+                    <label for="username">Username or Email</label>
+                    <input 
+                        type="text" 
+                        id="username" 
+                        name="username" 
+                        placeholder="Enter your username or email"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="Enter your password"
+                        required
+                    >
+                </div>
+
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">Remember me</label>
+                </div>
+
+                <button type="submit" class="login-btn">Login</button>
+            </form>
+
+            <div class="form-footer">
+                <a href="#forgot-password" class="forgot-password">Forgot Password?</a>
+                <span class="separator">•</span>
+                <a href="#sign-up" class="sign-up">Sign Up</a>
+            </div>
+
+            <div class="support-info">
+                <p>Need help? Contact support at <strong>support@sttextstickles.edu</strong></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
